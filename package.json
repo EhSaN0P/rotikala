@@ -1,0 +1,23 @@
+{
+  "name": "rotikala",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "dependencies": {
+    "es6-object-assign": "^1.1.0",
+    "jquery": "^3.7.1",
+    "prettier": "^3.6.2",
+    "prettier-plugin-tailwindcss": "^0.6.14",
+    "promise-polyfill": "^6.1.0",
+    "sweetalert": "^2.1.2",
+    "tailwindcss": "^4.1.14"
+  },
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
